@@ -19,6 +19,7 @@ Standby Clock gives each monitor a role when my KDE Plasma desktop goes idle. Th
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Implementation](#implementation)
 1. [Display previews](#display-previews)
 1. [From a listening session to an idle desktop](#from-a-listening-session-to-an-idle-desktop)
 1. [Reading the time from across the room](#reading-the-time-from-across-the-room)
@@ -27,6 +28,15 @@ Standby Clock gives each monitor a role when my KDE Plasma desktop goes idle. Th
 1. [What the integration checks](#what-the-integration-checks)
 
 </details>
+
+## Implementation
+
+| Technology | Role |
+| --- | --- |
+| C++17 and Qt 6 | The host uses KDE IdleTime to detect inactivity, D-Bus to check media sessions and LayerShellQt to place each display surface. |
+| QML and Qt Quick | The clock face draws the digits and timer controls. Qt WebEngine displays the mechanical watch on secondary screens. |
+| JavaScript and Node.js | An offline packaging script combines the Vite output with the SimWatch and Three.js license notices. |
+| CMake and CTest | CMake builds the host and registers the media detection test with CTest. |
 
 ## Display previews
 
