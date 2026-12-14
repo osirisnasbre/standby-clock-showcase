@@ -19,6 +19,7 @@ Standby Clock gives each monitor a role when my KDE Plasma desktop goes idle. Th
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Display previews](#display-previews)
 1. [From a listening session to an idle desktop](#from-a-listening-session-to-an-idle-desktop)
 1. [Reading the time from across the room](#reading-the-time-from-across-the-room)
 1. [Using the clock as a timer](#using-the-clock-as-a-timer)
@@ -26,6 +27,15 @@ Standby Clock gives each monitor a role when my KDE Plasma desktop goes idle. Th
 1. [What the integration checks](#what-the-integration-checks)
 
 </details>
+
+## Display previews
+
+<table>
+<tr><th width="75%">Primary display</th><th width="25%">Secondary display</th></tr>
+<tr><td align="center"><img src="assets/previews/flip-clock.png" alt="Flip clock with a Portuguese date and timer controls"></td><td align="center"><img src="assets/previews/relogio-mecanico.png" alt="Adapted SimWatch gear train in portrait orientation"></td></tr>
+</table>
+
+The flip clock screenshot shows an earlier 12-hour layout. The current clock uses 24-hour time. The portrait display shows the offline adaptation of OlegG90’s SimWatch.
 
 ## From a listening session to an idle desktop
 
