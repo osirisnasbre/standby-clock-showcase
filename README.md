@@ -2,20 +2,25 @@
 
 # Standby Clock
 
-**Technology** · C++, Qt, QML and JavaScript for KDE Plasma on Wayland
+A multi-monitor idle clock for KDE Plasma. The main display shows a 24-hour flip clock. On the other screens, the gears of a mechanical watch turn in 3D.
 
-## Overview
+**3D credit** · [OlegG90](https://github.com/OlegG90) created [SimWatch](https://github.com/OlegG90/watch-simulator/tree/c89cbb21b00e330d2ac427aac3749b513eb9a464), the mechanical watch simulation. I adapted it for offline use on the secondary displays and integrated it into the desktop clock. The original simulation is [MIT licensed](https://github.com/OlegG90/watch-simulator/blob/c89cbb21b00e330d2ac427aac3749b513eb9a464/LICENSE).
 
-When the desktop goes idle, a flip clock fills the main screen while a mechanical watch moves in 3D on the other displays. Moving the pointer over the digits reveals a countdown timer and a stopwatch. Both work offline, so the clock is useful during a focused work session as well as a break.
+[Explore the original SimWatch demo](https://olegg90.github.io/watch-simulator/)
 
-## Design challenge
+## When the clock appears
 
-Someone listening to music can leave the keyboard untouched for a long time. The clock checks for active playback and gives the listener a fresh idle period once the audio ends. Users can still bring up the clock whenever they choose.
+| Desktop state | Behavior |
+| --- | --- |
+| Five minutes idle | The clock opens automatically. |
+| Music or video playing | Automatic activation waits. |
+| Playback stops | A fresh five-minute idle period begins. |
+| Manual launch | The clock opens on demand. |
 
-## Why there is no download
+The integration checks Plasma power management, MPRIS players and active audio streams. This covers the case where Spotify is playing in the background and the mouse hasn't moved for several minutes.
 
-The clock depends on specific Plasma desktop features and display behavior. This showcase covers that integration without distributing a desktop installer.
+## On the main screen
 
----
+Hover over the flip clock to reveal the countdown timer and stopwatch. Both work offline. Plasma still handles screen locking.
 
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+**Desktop integration** · C++, Qt, QML, JavaScript, KDE Plasma 6 and Wayland
