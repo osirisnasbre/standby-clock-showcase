@@ -106,6 +106,10 @@ The digits use tabular figures so a pair of ones occupies the same advance width
 
 ## Using the clock as a timer
 
+| Stopwatch ready to start | Five-minute countdown |
+| --- | --- |
+| ![Stopwatch at zero with start and reset controls](assets/previews/stopwatch.png) | ![Timer set to five minutes with time adjustment controls](assets/previews/countdown.png) |
+
 Moving the pointer over the digital clock reveals the controls. They recede after a short period of inactivity so the screen can return to a quiet display. The countdown accepts minutes and seconds. The stopwatch measures elapsed time. Both offer start, pause and reset actions.
 
 The two modes share a display but handle time differently. A countdown stores a deadline. Pausing it captures the remaining interval, and resuming it establishes a new deadline from that remainder. The stopwatch stores its starting point and preserves the elapsed interval when paused. Both modes calculate a fresh value from timestamps whenever the interface refreshes. A delayed animation frame therefore does not count as a lost second.
